@@ -1,0 +1,6 @@
+node_modules/
+.next/
+books/
+*.epub
+.DS_Store
+*.tsbuildinfo
